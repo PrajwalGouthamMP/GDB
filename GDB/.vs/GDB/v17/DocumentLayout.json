@@ -1,0 +1,583 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\prajwal\\source\\repos\\GDB\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{928CB26D-D139-4E21-9AFF-CDC27063AEBB}|Datastore\\Datastore.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\datastore\\accounttableinmemory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{928CB26D-D139-4E21-9AFF-CDC27063AEBB}|Datastore\\Datastore.csproj|solutionrelative:datastore\\accounttableinmemory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C59F88E-931C-404C-8351-879CA8522D90}|GDB.API\\GDB.API.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.api\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C59F88E-931C-404C-8351-879CA8522D90}|GDB.API\\GDB.API.csproj|solutionrelative:gdb.api\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225AD598-0FA1-4D69-AEAA-687C1017335B}|GDB.External.API.Aadhar\\GDB.External.API.Aadhar.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.external.api.aadhar\\aadharcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225AD598-0FA1-4D69-AEAA-687C1017335B}|GDB.External.API.Aadhar\\GDB.External.API.Aadhar.csproj|solutionrelative:gdb.external.api.aadhar\\aadharcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56B87B1F-6E13-4DD0-9D64-DA16767A3E16}|GDB.External.API.CompanyRegistrationNumber\\GDB.External.API.CompanyRegistrationNumber.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.external.api.companyregistrationnumber\\companyregistrationnumbercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56B87B1F-6E13-4DD0-9D64-DA16767A3E16}|GDB.External.API.CompanyRegistrationNumber\\GDB.External.API.CompanyRegistrationNumber.csproj|solutionrelative:gdb.external.api.companyregistrationnumber\\companyregistrationnumbercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F602F610-BBA1-4837-96BA-5EC31DF93BD4}|GDB.Repositories\\GDB.Repositories.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.repositories\\gdb.repositories.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F602F610-BBA1-4837-96BA-5EC31DF93BD4}|GDB.Repositories\\GDB.Repositories.csproj|solutionrelative:gdb.repositories\\gdb.repositories.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36DAA050-6BB6-423C-8148-5D0F04E054EB}|GDB.Business.Services\\GDB.Business.Services.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.business.services\\gdb.business.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{36DAA050-6BB6-423C-8148-5D0F04E054EB}|GDB.Business.Services\\GDB.Business.Services.csproj|solutionrelative:gdb.business.services\\gdb.business.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC402B3-847D-4662-A35B-6F7B9922A4A6}|GDB.Business.Entities\\GDB.Business.Entities.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.business.entities\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC402B3-847D-4662-A35B-6F7B9922A4A6}|GDB.Business.Entities\\GDB.Business.Entities.csproj|solutionrelative:gdb.business.entities\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC402B3-847D-4662-A35B-6F7B9922A4A6}|GDB.Business.Entities\\GDB.Business.Entities.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.business.entities\\savings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC402B3-847D-4662-A35B-6F7B9922A4A6}|GDB.Business.Entities\\GDB.Business.Entities.csproj|solutionrelative:gdb.business.entities\\savings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CA9E077-1448-4701-AE9A-91D50FAE1D5A}|GDB.UI.ConsoleApp\\GDB.UI.ConsoleApp.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.ui.consoleapp\\accountui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CA9E077-1448-4701-AE9A-91D50FAE1D5A}|GDB.UI.ConsoleApp\\GDB.UI.ConsoleApp.csproj|solutionrelative:gdb.ui.consoleapp\\accountui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC402B3-847D-4662-A35B-6F7B9922A4A6}|GDB.Business.Entities\\GDB.Business.Entities.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.business.entities\\current.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC402B3-847D-4662-A35B-6F7B9922A4A6}|GDB.Business.Entities\\GDB.Business.Entities.csproj|solutionrelative:gdb.business.entities\\current.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.utilities\\validators\\iaccountvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|solutionrelative:gdb.utilities\\validators\\iaccountvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.utilities\\validators\\currentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|solutionrelative:gdb.utilities\\validators\\currentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.utilities\\validators\\icurrentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|solutionrelative:gdb.utilities\\validators\\icurrentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.utilities\\validators\\savingsvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|solutionrelative:gdb.utilities\\validators\\savingsvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.utilities\\validators\\accountvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|solutionrelative:gdb.utilities\\validators\\accountvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC402B3-847D-4662-A35B-6F7B9922A4A6}|GDB.Business.Entities\\GDB.Business.Entities.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.business.entities\\privilage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC402B3-847D-4662-A35B-6F7B9922A4A6}|GDB.Business.Entities\\GDB.Business.Entities.csproj|solutionrelative:gdb.business.entities\\privilage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.utilities\\validators\\isavingsvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|solutionrelative:gdb.utilities\\validators\\isavingsvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CA9E077-1448-4701-AE9A-91D50FAE1D5A}|GDB.UI.ConsoleApp\\GDB.UI.ConsoleApp.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.ui.consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CA9E077-1448-4701-AE9A-91D50FAE1D5A}|GDB.UI.ConsoleApp\\GDB.UI.ConsoleApp.csproj|solutionrelative:gdb.ui.consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.utilities\\validators\\accountvalidatorfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|solutionrelative:gdb.utilities\\validators\\accountvalidatorfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.utilities\\exceptions\\invalidgenderexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|solutionrelative:gdb.utilities\\exceptions\\invalidgenderexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.utilities\\exceptions\\invaliddateofbirthexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|solutionrelative:gdb.utilities\\exceptions\\invaliddateofbirthexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.utilities\\exceptions\\invalidaadharexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|solutionrelative:gdb.utilities\\exceptions\\invalidaadharexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.utilities\\exceptions\\invalidaccounttypeexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|solutionrelative:gdb.utilities\\exceptions\\invalidaccounttypeexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.utilities\\exceptions\\invalidbalanceexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|solutionrelative:gdb.utilities\\exceptions\\invalidbalanceexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.utilities\\exceptions\\invalidcompanyregistrationnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|solutionrelative:gdb.utilities\\exceptions\\invalidcompanyregistrationnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.utilities\\exceptions\\invalidcompanywebsite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|solutionrelative:gdb.utilities\\exceptions\\invalidcompanywebsite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.utilities\\exceptions\\invalidemailexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|solutionrelative:gdb.utilities\\exceptions\\invalidemailexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.utilities\\exceptions\\invalidpinnumberexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|solutionrelative:gdb.utilities\\exceptions\\invalidpinnumberexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.utilities\\exceptions\\invalidphonenumberexception .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|solutionrelative:gdb.utilities\\exceptions\\invalidphonenumberexception .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.utilities\\exceptions\\invalidnameexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|solutionrelative:gdb.utilities\\exceptions\\invalidnameexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CA9E077-1448-4701-AE9A-91D50FAE1D5A}|GDB.UI.ConsoleApp\\GDB.UI.ConsoleApp.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.ui.consoleapp\\exceptions\\accountnullreferenceexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CA9E077-1448-4701-AE9A-91D50FAE1D5A}|GDB.UI.ConsoleApp\\GDB.UI.ConsoleApp.csproj|solutionrelative:gdb.ui.consoleapp\\exceptions\\accountnullreferenceexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.utilities\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D421DDB-FD49-478C-A0D3-083EF6C9B0A5}|GDB.Utilities\\GDB.Utilities.csproj|solutionrelative:gdb.utilities\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F602F610-BBA1-4837-96BA-5EC31DF93BD4}|GDB.Repositories\\GDB.Repositories.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.repositories\\accountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F602F610-BBA1-4837-96BA-5EC31DF93BD4}|GDB.Repositories\\GDB.Repositories.csproj|solutionrelative:gdb.repositories\\accountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36DAA050-6BB6-423C-8148-5D0F04E054EB}|GDB.Business.Services\\GDB.Business.Services.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.business.services\\accountservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36DAA050-6BB6-423C-8148-5D0F04E054EB}|GDB.Business.Services\\GDB.Business.Services.csproj|solutionrelative:gdb.business.services\\accountservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CA9E077-1448-4701-AE9A-91D50FAE1D5A}|GDB.UI.ConsoleApp\\GDB.UI.ConsoleApp.csproj|c:\\users\\prajwal\\source\\repos\\gdb\\gdb.ui.consoleapp\\gdb.ui.consoleapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6CA9E077-1448-4701-AE9A-91D50FAE1D5A}|GDB.UI.ConsoleApp\\GDB.UI.ConsoleApp.csproj|solutionrelative:gdb.ui.consoleapp\\gdb.ui.consoleapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountTableInMemory.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\Datastore\\AccountTableInMemory.cs",
+              "RelativeDocumentMoniker": "Datastore\\AccountTableInMemory.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\Datastore\\AccountTableInMemory.cs",
+              "RelativeToolTip": "Datastore\\AccountTableInMemory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T09:16:56.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AadharController.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.External.API.Aadhar\\AadharController.cs",
+              "RelativeDocumentMoniker": "GDB.External.API.Aadhar\\AadharController.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.External.API.Aadhar\\AadharController.cs",
+              "RelativeToolTip": "GDB.External.API.Aadhar\\AadharController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T06:37:35.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GDB.Repositories.csproj",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Repositories\\GDB.Repositories.csproj",
+              "RelativeDocumentMoniker": "GDB.Repositories\\GDB.Repositories.csproj",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Repositories\\GDB.Repositories.csproj",
+              "RelativeToolTip": "GDB.Repositories\\GDB.Repositories.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-25T06:37:34.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GDB.Business.Services.csproj",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Business.Services\\GDB.Business.Services.csproj",
+              "RelativeDocumentMoniker": "GDB.Business.Services\\GDB.Business.Services.csproj",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Business.Services\\GDB.Business.Services.csproj",
+              "RelativeToolTip": "GDB.Business.Services\\GDB.Business.Services.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-25T06:37:33.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AccountUI.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.UI.ConsoleApp\\AccountUI.cs",
+              "RelativeDocumentMoniker": "GDB.UI.ConsoleApp\\AccountUI.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.UI.ConsoleApp\\AccountUI.cs",
+              "RelativeToolTip": "GDB.UI.ConsoleApp\\AccountUI.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAxwOgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T13:11:34.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountsController.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.API\\AccountsController.cs",
+              "RelativeDocumentMoniker": "GDB.API\\AccountsController.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.API\\AccountsController.cs",
+              "RelativeToolTip": "GDB.API\\AccountsController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA7wBsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T12:38:39.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CompanyRegistrationNumberController.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.External.API.CompanyRegistrationNumber\\CompanyRegistrationNumberController.cs",
+              "RelativeDocumentMoniker": "GDB.External.API.CompanyRegistrationNumber\\CompanyRegistrationNumberController.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.External.API.CompanyRegistrationNumber\\CompanyRegistrationNumberController.cs",
+              "RelativeToolTip": "GDB.External.API.CompanyRegistrationNumber\\CompanyRegistrationNumberController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T06:37:34.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Business.Entities\\Account.cs",
+              "RelativeDocumentMoniker": "GDB.Business.Entities\\Account.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Business.Entities\\Account.cs",
+              "RelativeToolTip": "GDB.Business.Entities\\Account.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwDgAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T12:43:40.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Savings.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Business.Entities\\Savings.cs",
+              "RelativeDocumentMoniker": "GDB.Business.Entities\\Savings.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Business.Entities\\Savings.cs",
+              "RelativeToolTip": "GDB.Business.Entities\\Savings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T09:02:49.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Current.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Business.Entities\\Current.cs",
+              "RelativeDocumentMoniker": "GDB.Business.Entities\\Current.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Business.Entities\\Current.cs",
+              "RelativeToolTip": "GDB.Business.Entities\\Current.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T09:02:25.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IAccountValidator.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Validators\\IAccountValidator.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Validators\\IAccountValidator.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Validators\\IAccountValidator.cs",
+              "RelativeToolTip": "GDB.Utilities\\Validators\\IAccountValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T05:46:32.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CurrentValidator.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Validators\\CurrentValidator.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Validators\\CurrentValidator.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Validators\\CurrentValidator.cs",
+              "RelativeToolTip": "GDB.Utilities\\Validators\\CurrentValidator.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T12:46:07.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ICurrentValidator.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Validators\\ICurrentValidator.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Validators\\ICurrentValidator.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Validators\\ICurrentValidator.cs",
+              "RelativeToolTip": "GDB.Utilities\\Validators\\ICurrentValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T07:09:32.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SavingsValidator.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Validators\\SavingsValidator.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Validators\\SavingsValidator.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Validators\\SavingsValidator.cs",
+              "RelativeToolTip": "GDB.Utilities\\Validators\\SavingsValidator.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T12:45:35.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AccountValidator.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Validators\\AccountValidator.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Validators\\AccountValidator.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Validators\\AccountValidator.cs",
+              "RelativeToolTip": "GDB.Utilities\\Validators\\AccountValidator.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAA5wDoAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T12:45:16.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Privilage.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Business.Entities\\Privilage.cs",
+              "RelativeDocumentMoniker": "GDB.Business.Entities\\Privilage.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Business.Entities\\Privilage.cs",
+              "RelativeToolTip": "GDB.Business.Entities\\Privilage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T09:02:30.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ISavingsValidator.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Validators\\ISavingsValidator.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Validators\\ISavingsValidator.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Validators\\ISavingsValidator.cs",
+              "RelativeToolTip": "GDB.Utilities\\Validators\\ISavingsValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T14:14:01.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.UI.ConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "GDB.UI.ConsoleApp\\Program.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.UI.ConsoleApp\\Program.cs",
+              "RelativeToolTip": "GDB.UI.ConsoleApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T12:41:28.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AccountValidatorFactory.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Validators\\AccountValidatorFactory.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Validators\\AccountValidatorFactory.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Validators\\AccountValidatorFactory.cs",
+              "RelativeToolTip": "GDB.Utilities\\Validators\\AccountValidatorFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T14:18:07.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "InvalidGenderException.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Exceptions\\InvalidGenderException.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Exceptions\\InvalidGenderException.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Exceptions\\InvalidGenderException.cs",
+              "RelativeToolTip": "GDB.Utilities\\Exceptions\\InvalidGenderException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:03:38.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "InvalidDateOfBirthException.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Exceptions\\InvalidDateOfBirthException.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Exceptions\\InvalidDateOfBirthException.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Exceptions\\InvalidDateOfBirthException.cs",
+              "RelativeToolTip": "GDB.Utilities\\Exceptions\\InvalidDateOfBirthException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T06:12:58.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "InvalidAadharException.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Exceptions\\InvalidAadharException.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Exceptions\\InvalidAadharException.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Exceptions\\InvalidAadharException.cs",
+              "RelativeToolTip": "GDB.Utilities\\Exceptions\\InvalidAadharException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:01:59.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "InvalidAccountTypeException.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Exceptions\\InvalidAccountTypeException.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Exceptions\\InvalidAccountTypeException.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Exceptions\\InvalidAccountTypeException.cs",
+              "RelativeToolTip": "GDB.Utilities\\Exceptions\\InvalidAccountTypeException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:10:14.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "InvalidBalanceException.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Exceptions\\InvalidBalanceException.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Exceptions\\InvalidBalanceException.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Exceptions\\InvalidBalanceException.cs",
+              "RelativeToolTip": "GDB.Utilities\\Exceptions\\InvalidBalanceException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:05:35.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "InvalidCompanyRegistrationNumber.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Exceptions\\InvalidCompanyRegistrationNumber.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Exceptions\\InvalidCompanyRegistrationNumber.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Exceptions\\InvalidCompanyRegistrationNumber.cs",
+              "RelativeToolTip": "GDB.Utilities\\Exceptions\\InvalidCompanyRegistrationNumber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:04:07.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "InvalidCompanyWebsite.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Exceptions\\InvalidCompanyWebsite.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Exceptions\\InvalidCompanyWebsite.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Exceptions\\InvalidCompanyWebsite.cs",
+              "RelativeToolTip": "GDB.Utilities\\Exceptions\\InvalidCompanyWebsite.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:08:49.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "InvalidEmailException.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Exceptions\\InvalidEmailException.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Exceptions\\InvalidEmailException.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Exceptions\\InvalidEmailException.cs",
+              "RelativeToolTip": "GDB.Utilities\\Exceptions\\InvalidEmailException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T12:59:39.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "InvalidPinNumberException.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Exceptions\\InvalidPinNumberException.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Exceptions\\InvalidPinNumberException.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Exceptions\\InvalidPinNumberException.cs",
+              "RelativeToolTip": "GDB.Utilities\\Exceptions\\InvalidPinNumberException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:06:28.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "InvalidPhoneNumberException .cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Exceptions\\InvalidPhoneNumberException .cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Exceptions\\InvalidPhoneNumberException .cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Exceptions\\InvalidPhoneNumberException .cs",
+              "RelativeToolTip": "GDB.Utilities\\Exceptions\\InvalidPhoneNumberException .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:00:16.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "InvalidNameException.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Exceptions\\InvalidNameException.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Exceptions\\InvalidNameException.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Exceptions\\InvalidNameException.cs",
+              "RelativeToolTip": "GDB.Utilities\\Exceptions\\InvalidNameException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T12:57:02.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AccountNullReferenceException.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.UI.ConsoleApp\\Exceptions\\AccountNullReferenceException.cs",
+              "RelativeDocumentMoniker": "GDB.UI.ConsoleApp\\Exceptions\\AccountNullReferenceException.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.UI.ConsoleApp\\Exceptions\\AccountNullReferenceException.cs",
+              "RelativeToolTip": "GDB.UI.ConsoleApp\\Exceptions\\AccountNullReferenceException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:55:11.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Class1.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Class1.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\Class1.cs",
+              "RelativeToolTip": "GDB.Utilities\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T12:43:19.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AccountServices.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Business.Services\\AccountServices.cs",
+              "RelativeDocumentMoniker": "GDB.Business.Services\\AccountServices.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Business.Services\\AccountServices.cs",
+              "RelativeToolTip": "GDB.Business.Services\\AccountServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T12:44:28.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AccountRepository.cs",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Repositories\\AccountRepository.cs",
+              "RelativeDocumentMoniker": "GDB.Repositories\\AccountRepository.cs",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Repositories\\AccountRepository.cs",
+              "RelativeToolTip": "GDB.Repositories\\AccountRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T12:39:55.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "GDB.UI.ConsoleApp.csproj",
+              "DocumentMoniker": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.UI.ConsoleApp\\GDB.UI.ConsoleApp.csproj",
+              "RelativeDocumentMoniker": "GDB.UI.ConsoleApp\\GDB.UI.ConsoleApp.csproj",
+              "ToolTip": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.UI.ConsoleApp\\GDB.UI.ConsoleApp.csproj",
+              "RelativeToolTip": "GDB.UI.ConsoleApp\\GDB.UI.ConsoleApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-19T12:49:46.648Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

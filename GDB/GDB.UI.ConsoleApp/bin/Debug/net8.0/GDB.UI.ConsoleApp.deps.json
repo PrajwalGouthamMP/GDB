@@ -1,0 +1,104 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "GDB.UI.ConsoleApp/1.0.0": {
+        "dependencies": {
+          "GDB.API": "1.0.0",
+          "GDB.Business.Entities": "1.0.0",
+          "GDB.Utilities": "1.0.0"
+        },
+        "runtime": {
+          "GDB.UI.ConsoleApp.dll": {}
+        }
+      },
+      "GDB.API/1.0.0": {
+        "dependencies": {
+          "GDB.Business.Entities": "1.0.0",
+          "GDB.Business.Services": "1.0.0"
+        },
+        "runtime": {
+          "GDB.API.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "GDB.Business.Entities/1.0.0": {
+        "runtime": {
+          "GDB.Business.Entities.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "GDB.Business.Services/1.0.0": {
+        "dependencies": {
+          "GDB.Business.Entities": "1.0.0",
+          "GDB.Repositories": "1.0.0"
+        },
+        "runtime": {
+          "GDB.Business.Services.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "GDB.Repositories/1.0.0": {
+        "dependencies": {
+          "GDB.Business.Entities": "1.0.0"
+        },
+        "runtime": {
+          "GDB.Repositories.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "GDB.Utilities/1.0.0": {
+        "runtime": {
+          "GDB.Utilities.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GDB.UI.ConsoleApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GDB.API/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GDB.Business.Entities/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GDB.Business.Services/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GDB.Repositories/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GDB.Utilities/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

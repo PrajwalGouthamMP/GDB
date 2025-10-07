@@ -1,0 +1,202 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "Datastore/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "GDB.Business.Entities": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Datastore.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Datastore.dll": {}
+        }
+      },
+      "GDB.API/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "GDB.Business.Entities": "1.0.0",
+          "GDB.Business.Services": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/GDB.API.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/GDB.API.dll": {}
+        }
+      },
+      "GDB.Business.Entities/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/GDB.Business.Entities.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/GDB.Business.Entities.dll": {}
+        }
+      },
+      "GDB.Business.Services/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "Datastore": "1.0.0",
+          "GDB.Business.Entities": "1.0.0",
+          "GDB.Repositories": "1.0.0",
+          "GDB.Utilities": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/GDB.Business.Services.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/GDB.Business.Services.dll": {}
+        }
+      },
+      "GDB.Repositories/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "Datastore": "1.0.0",
+          "GDB.Business.Entities": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/GDB.Repositories.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/GDB.Repositories.dll": {}
+        }
+      },
+      "GDB.Utilities/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/GDB.Utilities.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/GDB.Utilities.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Datastore/1.0.0": {
+      "type": "project",
+      "path": "../Datastore/Datastore.csproj",
+      "msbuildProject": "../Datastore/Datastore.csproj"
+    },
+    "GDB.API/1.0.0": {
+      "type": "project",
+      "path": "../GDB.API/GDB.API.csproj",
+      "msbuildProject": "../GDB.API/GDB.API.csproj"
+    },
+    "GDB.Business.Entities/1.0.0": {
+      "type": "project",
+      "path": "../GDB.Business.Entities/GDB.Business.Entities.csproj",
+      "msbuildProject": "../GDB.Business.Entities/GDB.Business.Entities.csproj"
+    },
+    "GDB.Business.Services/1.0.0": {
+      "type": "project",
+      "path": "../GDB.Business.Services/GDB.Business.Services.csproj",
+      "msbuildProject": "../GDB.Business.Services/GDB.Business.Services.csproj"
+    },
+    "GDB.Repositories/1.0.0": {
+      "type": "project",
+      "path": "../GDB.Repositories/GDB.Repositories.csproj",
+      "msbuildProject": "../GDB.Repositories/GDB.Repositories.csproj"
+    },
+    "GDB.Utilities/1.0.0": {
+      "type": "project",
+      "path": "../GDB.Utilities/GDB.Utilities.csproj",
+      "msbuildProject": "../GDB.Utilities/GDB.Utilities.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "GDB.API >= 1.0.0",
+      "GDB.Business.Entities >= 1.0.0",
+      "GDB.Utilities >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\prajwal\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.UI.ConsoleApp\\GDB.UI.ConsoleApp.csproj",
+      "projectName": "GDB.UI.ConsoleApp",
+      "projectPath": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.UI.ConsoleApp\\GDB.UI.ConsoleApp.csproj",
+      "packagesPath": "C:\\Users\\prajwal\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.UI.ConsoleApp\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\prajwal\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.API\\GDB.API.csproj": {
+              "projectPath": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.API\\GDB.API.csproj"
+            },
+            "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Business.Entities\\GDB.Business.Entities.csproj": {
+              "projectPath": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Business.Entities\\GDB.Business.Entities.csproj"
+            },
+            "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\GDB.Utilities.csproj": {
+              "projectPath": "C:\\Users\\prajwal\\source\\repos\\GDB\\GDB.Utilities\\GDB.Utilities.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

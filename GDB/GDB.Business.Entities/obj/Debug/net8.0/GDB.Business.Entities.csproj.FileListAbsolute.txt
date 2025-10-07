@@ -1,0 +1,11 @@
+C:\Users\prajwal\source\repos\GDB\GDB.Business.Entities\bin\Debug\net8.0\GDB.Business.Entities.deps.json
+C:\Users\prajwal\source\repos\GDB\GDB.Business.Entities\bin\Debug\net8.0\GDB.Business.Entities.dll
+C:\Users\prajwal\source\repos\GDB\GDB.Business.Entities\bin\Debug\net8.0\GDB.Business.Entities.pdb
+C:\Users\prajwal\source\repos\GDB\GDB.Business.Entities\obj\Debug\net8.0\GDB.Business.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\prajwal\source\repos\GDB\GDB.Business.Entities\obj\Debug\net8.0\GDB.Business.Entities.AssemblyInfoInputs.cache
+C:\Users\prajwal\source\repos\GDB\GDB.Business.Entities\obj\Debug\net8.0\GDB.Business.Entities.AssemblyInfo.cs
+C:\Users\prajwal\source\repos\GDB\GDB.Business.Entities\obj\Debug\net8.0\GDB.Business.Entities.csproj.CoreCompileInputs.cache
+C:\Users\prajwal\source\repos\GDB\GDB.Business.Entities\obj\Debug\net8.0\GDB.Business.Entities.dll
+C:\Users\prajwal\source\repos\GDB\GDB.Business.Entities\obj\Debug\net8.0\refint\GDB.Business.Entities.dll
+C:\Users\prajwal\source\repos\GDB\GDB.Business.Entities\obj\Debug\net8.0\GDB.Business.Entities.pdb
+C:\Users\prajwal\source\repos\GDB\GDB.Business.Entities\obj\Debug\net8.0\ref\GDB.Business.Entities.dll

@@ -1,0 +1,22 @@
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.External.Notification.API\bin\Debug\net8.0\GDB.External.Notification.API.deps.json
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.External.Notification.API\bin\Debug\net8.0\GDB.External.Notification.API.dll
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.External.Notification.API\bin\Debug\net8.0\GDB.External.Notification.API.pdb
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.External.Notification.API\obj\Debug\net8.0\GDB.External.Notification.API.GeneratedMSBuildEditorConfig.editorconfig
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.External.Notification.API\obj\Debug\net8.0\GDB.External.Notification.API.AssemblyInfoInputs.cache
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.External.Notification.API\obj\Debug\net8.0\GDB.External.Notification.API.AssemblyInfo.cs
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.External.Notification.API\obj\Debug\net8.0\GDB.External.Notification.API.csproj.CoreCompileInputs.cache
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.External.Notification.API\obj\Debug\net8.0\GDB.External.Notification.API.dll
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.External.Notification.API\obj\Debug\net8.0\refint\GDB.External.Notification.API.dll
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.External.Notification.API\obj\Debug\net8.0\GDB.External.Notification.API.pdb
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.External.Notification.API\obj\Debug\net8.0\ref\GDB.External.Notification.API.dll
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.External.Notification.API\bin\Debug\net8.0\GDB.External.Notification.API.deps.json
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.External.Notification.API\bin\Debug\net8.0\GDB.External.Notification.API.dll
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.External.Notification.API\bin\Debug\net8.0\GDB.External.Notification.API.pdb
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.External.Notification.API\obj\Debug\net8.0\GDB.External.Notification.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.External.Notification.API\obj\Debug\net8.0\GDB.External.Notification.API.AssemblyInfoInputs.cache
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.External.Notification.API\obj\Debug\net8.0\GDB.External.Notification.API.AssemblyInfo.cs
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.External.Notification.API\obj\Debug\net8.0\GDB.External.Notification.API.csproj.CoreCompileInputs.cache
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.External.Notification.API\obj\Debug\net8.0\GDB.External.Notification.API.dll
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.External.Notification.API\obj\Debug\net8.0\refint\GDB.External.Notification.API.dll
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.External.Notification.API\obj\Debug\net8.0\GDB.External.Notification.API.pdb
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.External.Notification.API\obj\Debug\net8.0\ref\GDB.External.Notification.API.dll

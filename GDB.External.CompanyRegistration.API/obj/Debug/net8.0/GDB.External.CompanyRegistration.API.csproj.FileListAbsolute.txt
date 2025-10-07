@@ -1,0 +1,44 @@
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.External.CompanyRegistration.API\bin\Debug\net8.0\GDB.External.CompanyRegistration.API.deps.json
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.External.CompanyRegistration.API\bin\Debug\net8.0\GDB.External.CompanyRegistration.API.dll
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.External.CompanyRegistration.API\bin\Debug\net8.0\GDB.External.CompanyRegistration.API.pdb
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\GDB.External.CompanyRegistration.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\GDB.External.CompanyRegistration.API.AssemblyInfoInputs.cache
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\GDB.External.CompanyRegistration.API.AssemblyInfo.cs
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\GDB.External.CompanyRegistration.API.csproj.CoreCompileInputs.cache
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\GDB.External.CompanyRegistration.API.dll
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\refint\GDB.External.CompanyRegistration.API.dll
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\GDB.External.CompanyRegistration.API.pdb
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\ref\GDB.External.CompanyRegistration.API.dll
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.External.CompanyRegistration.API\bin\Debug\net8.0\GDB.External.CompanyRegistration.API.deps.json
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.External.CompanyRegistration.API\bin\Debug\net8.0\GDB.External.CompanyRegistration.API.dll
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.External.CompanyRegistration.API\bin\Debug\net8.0\GDB.External.CompanyRegistration.API.pdb
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\GDB.External.CompanyRegistration.API.GeneratedMSBuildEditorConfig.editorconfig
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\GDB.External.CompanyRegistration.API.AssemblyInfoInputs.cache
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\GDB.External.CompanyRegistration.API.AssemblyInfo.cs
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\GDB.External.CompanyRegistration.API.csproj.CoreCompileInputs.cache
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\GDB.External.CompanyRegistration.API.dll
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\refint\GDB.External.CompanyRegistration.API.dll
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\GDB.External.CompanyRegistration.API.pdb
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\ref\GDB.External.CompanyRegistration.API.dll
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.External.CompanyRegistration.API\bin\Debug\net8.0\GDB.External.CompanyRegistration.API.deps.json
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.External.CompanyRegistration.API\bin\Debug\net8.0\GDB.External.CompanyRegistration.API.dll
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.External.CompanyRegistration.API\bin\Debug\net8.0\GDB.External.CompanyRegistration.API.pdb
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\GDB.External.CompanyRegistration.API.GeneratedMSBuildEditorConfig.editorconfig
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\GDB.External.CompanyRegistration.API.AssemblyInfoInputs.cache
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\GDB.External.CompanyRegistration.API.AssemblyInfo.cs
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\GDB.External.CompanyRegistration.API.csproj.CoreCompileInputs.cache
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\GDB.External.CompanyRegistration.API.dll
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\refint\GDB.External.CompanyRegistration.API.dll
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\GDB.External.CompanyRegistration.API.pdb
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\ref\GDB.External.CompanyRegistration.API.dll
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.External.CompanyRegistration.API\bin\Debug\net8.0\GDB.External.CompanyRegistration.API.deps.json
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.External.CompanyRegistration.API\bin\Debug\net8.0\GDB.External.CompanyRegistration.API.dll
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.External.CompanyRegistration.API\bin\Debug\net8.0\GDB.External.CompanyRegistration.API.pdb
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\GDB.External.CompanyRegistration.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\GDB.External.CompanyRegistration.API.AssemblyInfoInputs.cache
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\GDB.External.CompanyRegistration.API.AssemblyInfo.cs
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\GDB.External.CompanyRegistration.API.csproj.CoreCompileInputs.cache
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\GDB.External.CompanyRegistration.API.dll
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\refint\GDB.External.CompanyRegistration.API.dll
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\GDB.External.CompanyRegistration.API.pdb
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.External.CompanyRegistration.API\obj\Debug\net8.0\ref\GDB.External.CompanyRegistration.API.dll

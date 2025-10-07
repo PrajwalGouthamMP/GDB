@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Datastore\Datastore.csproj" />
+    <ProjectReference Include="..\GDB.Business.Entities\GDB.Business.Entities.csproj" />
+    <ProjectReference Include="..\GDB.Repositories\GDB.Repositories.csproj" />
+    <ProjectReference Include="..\GDB.Utilities\GDB.Utilities.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,11 @@
+C:\Users\prajwal\source\repos\GDB\GDB.Utilities\bin\Debug\net8.0\GDB.Utilities.deps.json
+C:\Users\prajwal\source\repos\GDB\GDB.Utilities\bin\Debug\net8.0\GDB.Utilities.dll
+C:\Users\prajwal\source\repos\GDB\GDB.Utilities\bin\Debug\net8.0\GDB.Utilities.pdb
+C:\Users\prajwal\source\repos\GDB\GDB.Utilities\obj\Debug\net8.0\GDB.Utilities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\prajwal\source\repos\GDB\GDB.Utilities\obj\Debug\net8.0\GDB.Utilities.AssemblyInfoInputs.cache
+C:\Users\prajwal\source\repos\GDB\GDB.Utilities\obj\Debug\net8.0\GDB.Utilities.AssemblyInfo.cs
+C:\Users\prajwal\source\repos\GDB\GDB.Utilities\obj\Debug\net8.0\GDB.Utilities.csproj.CoreCompileInputs.cache
+C:\Users\prajwal\source\repos\GDB\GDB.Utilities\obj\Debug\net8.0\GDB.Utilities.dll
+C:\Users\prajwal\source\repos\GDB\GDB.Utilities\obj\Debug\net8.0\refint\GDB.Utilities.dll
+C:\Users\prajwal\source\repos\GDB\GDB.Utilities\obj\Debug\net8.0\GDB.Utilities.pdb
+C:\Users\prajwal\source\repos\GDB\GDB.Utilities\obj\Debug\net8.0\ref\GDB.Utilities.dll

@@ -1,0 +1,15 @@
+C:\Users\prajwal\source\repos\GDB\GDB.Repositories\bin\Debug\net8.0\GDB.Repositories.deps.json
+C:\Users\prajwal\source\repos\GDB\GDB.Repositories\bin\Debug\net8.0\GDB.Repositories.dll
+C:\Users\prajwal\source\repos\GDB\GDB.Repositories\bin\Debug\net8.0\GDB.Repositories.pdb
+C:\Users\prajwal\source\repos\GDB\GDB.Repositories\bin\Debug\net8.0\GDB.Business.Entities.dll
+C:\Users\prajwal\source\repos\GDB\GDB.Repositories\bin\Debug\net8.0\GDB.Business.Entities.pdb
+C:\Users\prajwal\source\repos\GDB\GDB.Repositories\obj\Debug\net8.0\GDB.Repositories.csproj.AssemblyReference.cache
+C:\Users\prajwal\source\repos\GDB\GDB.Repositories\obj\Debug\net8.0\GDB.Repositories.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\prajwal\source\repos\GDB\GDB.Repositories\obj\Debug\net8.0\GDB.Repositories.AssemblyInfoInputs.cache
+C:\Users\prajwal\source\repos\GDB\GDB.Repositories\obj\Debug\net8.0\GDB.Repositories.AssemblyInfo.cs
+C:\Users\prajwal\source\repos\GDB\GDB.Repositories\obj\Debug\net8.0\GDB.Repositories.csproj.CoreCompileInputs.cache
+C:\Users\prajwal\source\repos\GDB\GDB.Repositories\obj\Debug\net8.0\GDB.Repo.45697B14.Up2Date
+C:\Users\prajwal\source\repos\GDB\GDB.Repositories\obj\Debug\net8.0\GDB.Repositories.dll
+C:\Users\prajwal\source\repos\GDB\GDB.Repositories\obj\Debug\net8.0\refint\GDB.Repositories.dll
+C:\Users\prajwal\source\repos\GDB\GDB.Repositories\obj\Debug\net8.0\GDB.Repositories.pdb
+C:\Users\prajwal\source\repos\GDB\GDB.Repositories\obj\Debug\net8.0\ref\GDB.Repositories.dll

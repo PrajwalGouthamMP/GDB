@@ -1,0 +1,138 @@
+C:\Users\Mrunal.Kulkarni\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Services.deps.json
+C:\Users\Mrunal.Kulkarni\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Services.dll
+C:\Users\Mrunal.Kulkarni\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Services.pdb
+C:\Users\Mrunal.Kulkarni\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mrunal.Kulkarni\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.AssemblyInfoInputs.cache
+C:\Users\Mrunal.Kulkarni\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.AssemblyInfo.cs
+C:\Users\Mrunal.Kulkarni\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.csproj.CoreCompileInputs.cache
+C:\Users\Mrunal.Kulkarni\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.dll
+C:\Users\Mrunal.Kulkarni\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\obj\Debug\net8.0\refint\GDB.Business.Services.dll
+C:\Users\Mrunal.Kulkarni\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.pdb
+C:\Users\Mrunal.Kulkarni\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\obj\Debug\net8.0\ref\GDB.Business.Services.dll
+C:\Users\Mrunal.Kulkarni\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Entities.dll
+C:\Users\Mrunal.Kulkarni\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Repositories.dll
+C:\Users\Mrunal.Kulkarni\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Entities.pdb
+C:\Users\Mrunal.Kulkarni\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Repositories.pdb
+C:\Users\Mrunal.Kulkarni\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.csproj.AssemblyReference.cache
+C:\Users\Mrunal.Kulkarni\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Busi.DA64BA51.Up2Date
+C:\Users\Sumithra\Downloads\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Services.deps.json
+C:\Users\Sumithra\Downloads\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Services.dll
+C:\Users\Sumithra\Downloads\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Services.pdb
+C:\Users\Sumithra\Downloads\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Entities.dll
+C:\Users\Sumithra\Downloads\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.Aadhar.API.dll
+C:\Users\Sumithra\Downloads\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Repositories.dll
+C:\Users\Sumithra\Downloads\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Utilities.dll
+C:\Users\Sumithra\Downloads\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Entities.pdb
+C:\Users\Sumithra\Downloads\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.Aadhar.API.pdb
+C:\Users\Sumithra\Downloads\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Repositories.pdb
+C:\Users\Sumithra\Downloads\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Utilities.pdb
+C:\Users\Sumithra\Downloads\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.csproj.AssemblyReference.cache
+C:\Users\Sumithra\Downloads\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sumithra\Downloads\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.AssemblyInfoInputs.cache
+C:\Users\Sumithra\Downloads\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.AssemblyInfo.cs
+C:\Users\Sumithra\Downloads\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.csproj.CoreCompileInputs.cache
+C:\Users\Sumithra\Downloads\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Busi.DA64BA51.Up2Date
+C:\Users\Sumithra\Downloads\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.dll
+C:\Users\Sumithra\Downloads\GDB\GDB.Business.Services\obj\Debug\net8.0\refint\GDB.Business.Services.dll
+C:\Users\Sumithra\Downloads\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.pdb
+C:\Users\Sumithra\Downloads\GDB\GDB.Business.Services\obj\Debug\net8.0\ref\GDB.Business.Services.dll
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Services.deps.json
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Services.dll
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Services.pdb
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Entities.dll
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.Aadhar.API.dll
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Repositories.dll
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Utilities.dll
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Entities.pdb
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.Aadhar.API.pdb
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Repositories.pdb
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Utilities.pdb
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.csproj.AssemblyReference.cache
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.AssemblyInfoInputs.cache
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.AssemblyInfo.cs
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.csproj.CoreCompileInputs.cache
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Busi.DA64BA51.Up2Date
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.dll
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\obj\Debug\net8.0\refint\GDB.Business.Services.dll
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.pdb
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\obj\Debug\net8.0\ref\GDB.Business.Services.dll
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.CompanyRegistration.API.dll
+C:\Users\Prithvi.Vasistha\OneDrive - Consilio\Documents\Projects\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.CompanyRegistration.API.pdb
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Services.deps.json
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Services.dll
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Services.pdb
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Entities.dll
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.Aadhar.API.dll
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.CompanyRegistration.API.dll
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Repositories.dll
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Utilities.dll
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Entities.pdb
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.Aadhar.API.pdb
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.CompanyRegistration.API.pdb
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Repositories.pdb
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Utilities.pdb
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.csproj.AssemblyReference.cache
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.GeneratedMSBuildEditorConfig.editorconfig
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.AssemblyInfoInputs.cache
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.AssemblyInfo.cs
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.csproj.CoreCompileInputs.cache
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Busi.DA64BA51.Up2Date
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.dll
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.Business.Services\obj\Debug\net8.0\refint\GDB.Business.Services.dll
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.pdb
+\\vmware-host\Shared Folders\SharedFolder\GDBWithFactoryImplementation\GDB\GDB.Business.Services\obj\Debug\net8.0\ref\GDB.Business.Services.dll
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Services.deps.json
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Services.dll
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Services.pdb
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Entities.dll
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.Aadhar.API.dll
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.CompanyRegistration.API.dll
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Repositories.dll
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Utilities.dll
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Entities.pdb
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.Aadhar.API.pdb
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.CompanyRegistration.API.pdb
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Repositories.pdb
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Utilities.pdb
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.csproj.AssemblyReference.cache
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.GeneratedMSBuildEditorConfig.editorconfig
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.AssemblyInfoInputs.cache
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.AssemblyInfo.cs
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.csproj.CoreCompileInputs.cache
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Busi.DA64BA51.Up2Date
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.dll
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\obj\Debug\net8.0\refint\GDB.Business.Services.dll
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.pdb
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\obj\Debug\net8.0\ref\GDB.Business.Services.dll
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.Notification.API.dll
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.NPCI.API.dll
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.Notification.API.pdb
+\\vmware-host\Shared Folders\Windows Shared Folder\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.NPCI.API.pdb
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Services.deps.json
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Services.dll
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Services.pdb
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Entities.dll
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.Aadhar.API.dll
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.CompanyRegistration.API.dll
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.Notification.API.dll
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.NPCI.API.dll
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Repositories.dll
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Utilities.dll
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Business.Entities.pdb
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.Aadhar.API.pdb
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.CompanyRegistration.API.pdb
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.Notification.API.pdb
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.External.NPCI.API.pdb
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Repositories.pdb
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\bin\Debug\net8.0\GDB.Utilities.pdb
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.csproj.AssemblyReference.cache
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.AssemblyInfoInputs.cache
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.AssemblyInfo.cs
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.csproj.CoreCompileInputs.cache
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Busi.DA64BA51.Up2Date
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.dll
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\obj\Debug\net8.0\refint\GDB.Business.Services.dll
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\obj\Debug\net8.0\GDB.Business.Services.pdb
+C:\Users\Prajwal.MP\OneDrive - Consilio\Documents\Visual Studio Repositories\GDB\GDB.Business.Services\obj\Debug\net8.0\ref\GDB.Business.Services.dll

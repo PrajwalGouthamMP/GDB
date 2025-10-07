@@ -1,0 +1,651 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A6A9AE06-A19C-47FE-9969-206A0CA67587}|UnitTestGDB\\GDBTest.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\unittestgdb\\accountservicetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AAD982D-DA05-4C5E-9E03-98C4AF71AC19}|GDB.UI.ConsoleApp\\GDB.UI.ConsoleApp.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.ui.consoleapp\\accountui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBB8A993-A54D-4A3E-85B6-3E585690B99C}|GDB.Utilities\\GDB.Utilities.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.utilities\\validators\\iaccountvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBB8A993-A54D-4A3E-85B6-3E585690B99C}|GDB.Utilities\\GDB.Utilities.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.utilities\\validators\\accountvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBB8A993-A54D-4A3E-85B6-3E585690B99C}|GDB.Utilities\\GDB.Utilities.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.utilities\\validators\\icurrentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53A4E9FB-D452-45B0-A097-1C9A20168D7F}|GDB.Business.Services\\GDB.Business.Services.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.business.services\\accounts\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53A4E9FB-D452-45B0-A097-1C9A20168D7F}|GDB.Business.Services\\GDB.Business.Services.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.business.services\\accounts\\accountprevilegmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26589492-21DA-497A-92D1-6944409EF9F0}|GDB.Repositories\\GDB.Repositories.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.repositories\\accountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26589492-21DA-497A-92D1-6944409EF9F0}|GDB.Repositories\\GDB.Repositories.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.repositories\\store\\transferlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE752AC5-FB98-43AA-862F-FE8D5515ECD7}|GDB.API\\GDB.API.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.api\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26589492-21DA-497A-92D1-6944409EF9F0}|GDB.Repositories\\GDB.Repositories.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.repositories\\iaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53A4E9FB-D452-45B0-A097-1C9A20168D7F}|GDB.Business.Services\\GDB.Business.Services.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.business.services\\accounts\\accountservicefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26589492-21DA-497A-92D1-6944409EF9F0}|GDB.Repositories\\GDB.Repositories.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.repositories\\store\\payeetableinmemory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26589492-21DA-497A-92D1-6944409EF9F0}|GDB.Repositories\\GDB.Repositories.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.repositories\\accountrepositoryfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26589492-21DA-497A-92D1-6944409EF9F0}|GDB.Repositories\\GDB.Repositories.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.repositories\\store\\accountstableinmemory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD2C3D4F-23A5-46D7-8817-5FFD75BA88AB}|GDB.Business.Entities\\GDB.Business.Entities.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.business.entities\\accounts\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD2C3D4F-23A5-46D7-8817-5FFD75BA88AB}|GDB.Business.Entities\\GDB.Business.Entities.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.business.entities\\accounts\\savings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD2C3D4F-23A5-46D7-8817-5FFD75BA88AB}|GDB.Business.Entities\\GDB.Business.Entities.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.business.entities\\payees\\payee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD2C3D4F-23A5-46D7-8817-5FFD75BA88AB}|GDB.Business.Entities\\GDB.Business.Entities.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.business.entities\\accounts\\current.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26589492-21DA-497A-92D1-6944409EF9F0}|GDB.Repositories\\GDB.Repositories.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.repositories\\accountrepositorysql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBB8A993-A54D-4A3E-85B6-3E585690B99C}|GDB.Utilities\\GDB.Utilities.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.utilities\\validators\\savingsvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBB8A993-A54D-4A3E-85B6-3E585690B99C}|GDB.Utilities\\GDB.Utilities.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.utilities\\validators\\currentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBB8A993-A54D-4A3E-85B6-3E585690B99C}|GDB.Utilities\\GDB.Utilities.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.utilities\\validators\\accountvalidatorfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD2C3D4F-23A5-46D7-8817-5FFD75BA88AB}|GDB.Business.Entities\\GDB.Business.Entities.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.business.entities\\transaction\\transferdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AAD982D-DA05-4C5E-9E03-98C4AF71AC19}|GDB.UI.ConsoleApp\\GDB.UI.ConsoleApp.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.ui.consoleapp\\gdb.ui.consoleapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBB8A993-A54D-4A3E-85B6-3E585690B99C}|GDB.Utilities\\GDB.Utilities.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.utilities\\validators\\exceptions\\unabletotransferamountexception .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBB8A993-A54D-4A3E-85B6-3E585690B99C}|GDB.Utilities\\GDB.Utilities.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.utilities\\validators\\exceptions\\payeeisinactiveexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD2C3D4F-23A5-46D7-8817-5FFD75BA88AB}|GDB.Business.Entities\\GDB.Business.Entities.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.business.entities\\payees\\payeestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98B36302-5E73-4772-B189-E37E8357A30C}|GDB.External.Notification.API\\GDB.External.Notification.API.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.external.notification.api\\accountnotificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6628DE8-0D6D-48C3-AF5C-F1A16FE46750}|GDB.External.NPCI.API\\GDB.External.NPCI.API.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.external.npci.api\\npcicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A08FB10-6894-45D2-8D69-E690CE5F11A1}|GDB.External.CompanyRegistration.API\\GDB.External.CompanyRegistration.API.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.external.companyregistration.api\\companyregistrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBB8A993-A54D-4A3E-85B6-3E585690B99C}|GDB.Utilities\\GDB.Utilities.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.utilities\\validators\\exceptions\\limitexceedingexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBB8A993-A54D-4A3E-85B6-3E585690B99C}|GDB.Utilities\\GDB.Utilities.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.utilities\\validators\\exceptions\\wrongpinexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD2C3D4F-23A5-46D7-8817-5FFD75BA88AB}|GDB.Business.Entities\\GDB.Business.Entities.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.business.entities\\payees\\payeesource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD2C3D4F-23A5-46D7-8817-5FFD75BA88AB}|GDB.Business.Entities\\GDB.Business.Entities.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.business.entities\\accounts\\privilege.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD2C3D4F-23A5-46D7-8817-5FFD75BA88AB}|GDB.Business.Entities\\GDB.Business.Entities.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.business.entities\\transaction\\withdrawdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD2C3D4F-23A5-46D7-8817-5FFD75BA88AB}|GDB.Business.Entities\\GDB.Business.Entities.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\gdb.business.entities\\transaction\\transfermode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\UnitTestGDB\\obj\\Debug\\net8.0\\GDBTest.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6A9AE06-A19C-47FE-9969-206A0CA67587}|UnitTestGDB\\GDBTest.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\unittestgdb\\savingsaccountvalidatortest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6A9AE06-A19C-47FE-9969-206A0CA67587}|UnitTestGDB\\GDBTest.csproj|\\\\vmware-host\\shared folders\\windows shared folder\\gdb\\unittestgdb\\currentaccountvalidatortest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\UnitTestGDB\\obj\\Debug\\net8.0\\SavingsAccountValidator.Test.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\UnitTestGDB\\obj\\Debug\\net8.0\\AccountValidator.Test.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountUI.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.UI.ConsoleApp\\AccountUI.cs",
+              "RelativeDocumentMoniker": "GDB.UI.ConsoleApp\\AccountUI.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.UI.ConsoleApp\\AccountUI.cs",
+              "RelativeToolTip": "GDB.UI.ConsoleApp\\AccountUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T01:38:01.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountValidator.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Utilities\\Validators\\AccountValidator.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Validators\\AccountValidator.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Utilities\\Validators\\AccountValidator.cs",
+              "RelativeToolTip": "GDB.Utilities\\Validators\\AccountValidator.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAHMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:00:52.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IAccountValidator.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Utilities\\Validators\\IAccountValidator.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Validators\\IAccountValidator.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Utilities\\Validators\\IAccountValidator.cs",
+              "RelativeToolTip": "GDB.Utilities\\Validators\\IAccountValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T12:49:37.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ICurrentValidator.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Utilities\\Validators\\ICurrentValidator.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Validators\\ICurrentValidator.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Utilities\\Validators\\ICurrentValidator.cs",
+              "RelativeToolTip": "GDB.Utilities\\Validators\\ICurrentValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T12:49:38.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountServiceTest.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\UnitTestGDB\\AccountServiceTest.cs",
+              "RelativeDocumentMoniker": "UnitTestGDB\\AccountServiceTest.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\UnitTestGDB\\AccountServiceTest.cs",
+              "RelativeToolTip": "UnitTestGDB\\AccountServiceTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:45:39.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AccountService.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Services\\Accounts\\AccountService.cs",
+              "RelativeDocumentMoniker": "GDB.Business.Services\\Accounts\\AccountService.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Services\\Accounts\\AccountService.cs",
+              "RelativeToolTip": "GDB.Business.Services\\Accounts\\AccountService.cs",
+              "ViewState": "AgIAAKcBAAAAAAAAAAAYwLQBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:38:02.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AccountPrevilegManager.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Services\\Accounts\\AccountPrevilegManager.cs",
+              "RelativeDocumentMoniker": "GDB.Business.Services\\Accounts\\AccountPrevilegManager.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Services\\Accounts\\AccountPrevilegManager.cs",
+              "RelativeToolTip": "GDB.Business.Services\\Accounts\\AccountPrevilegManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T10:38:50.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AccountRepository.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Repositories\\AccountRepository.cs",
+              "RelativeDocumentMoniker": "GDB.Repositories\\AccountRepository.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Repositories\\AccountRepository.cs",
+              "RelativeToolTip": "GDB.Repositories\\AccountRepository.cs",
+              "ViewState": "AgIAAKMAAAAAAAAAAIA9wLgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T09:50:43.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TransferLog.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Repositories\\Store\\TransferLog.cs",
+              "RelativeDocumentMoniker": "GDB.Repositories\\Store\\TransferLog.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Repositories\\Store\\TransferLog.cs",
+              "RelativeToolTip": "GDB.Repositories\\Store\\TransferLog.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAowDIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T12:02:16.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.API\\AccountController.cs",
+              "RelativeDocumentMoniker": "GDB.API\\AccountController.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.API\\AccountController.cs",
+              "RelativeToolTip": "GDB.API\\AccountController.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAowFEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T06:26:29.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IAccountRepository.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Repositories\\IAccountRepository.cs",
+              "RelativeDocumentMoniker": "GDB.Repositories\\IAccountRepository.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Repositories\\IAccountRepository.cs",
+              "RelativeToolTip": "GDB.Repositories\\IAccountRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T09:54:09.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AccountServiceFactory.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Services\\Accounts\\AccountServiceFactory.cs",
+              "RelativeDocumentMoniker": "GDB.Business.Services\\Accounts\\AccountServiceFactory.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Services\\Accounts\\AccountServiceFactory.cs",
+              "RelativeToolTip": "GDB.Business.Services\\Accounts\\AccountServiceFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T19:07:40.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PayeeTableInMemory.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Repositories\\Store\\PayeeTableInMemory.cs",
+              "RelativeDocumentMoniker": "GDB.Repositories\\Store\\PayeeTableInMemory.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Repositories\\Store\\PayeeTableInMemory.cs",
+              "RelativeToolTip": "GDB.Repositories\\Store\\PayeeTableInMemory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T12:11:10.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AccountRepositoryFactory.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Repositories\\AccountRepositoryFactory.cs",
+              "RelativeDocumentMoniker": "GDB.Repositories\\AccountRepositoryFactory.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Repositories\\AccountRepositoryFactory.cs",
+              "RelativeToolTip": "GDB.Repositories\\AccountRepositoryFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T12:43:34.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AccountsTableInMemory.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Repositories\\Store\\AccountsTableInMemory.cs",
+              "RelativeDocumentMoniker": "GDB.Repositories\\Store\\AccountsTableInMemory.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Repositories\\Store\\AccountsTableInMemory.cs",
+              "RelativeToolTip": "GDB.Repositories\\Store\\AccountsTableInMemory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T12:09:36.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Account.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Entities\\Accounts\\Account.cs",
+              "RelativeDocumentMoniker": "GDB.Business.Entities\\Accounts\\Account.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Entities\\Accounts\\Account.cs",
+              "RelativeToolTip": "GDB.Business.Entities\\Accounts\\Account.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAiwB8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T16:58:08.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Savings.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Entities\\Accounts\\Savings.cs",
+              "RelativeDocumentMoniker": "GDB.Business.Entities\\Accounts\\Savings.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Entities\\Accounts\\Savings.cs",
+              "RelativeToolTip": "GDB.Business.Entities\\Accounts\\Savings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T16:57:49.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Payee.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Entities\\Payees\\Payee.cs",
+              "RelativeDocumentMoniker": "GDB.Business.Entities\\Payees\\Payee.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Entities\\Payees\\Payee.cs",
+              "RelativeToolTip": "GDB.Business.Entities\\Payees\\Payee.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T07:43:16.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Current.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Entities\\Accounts\\Current.cs",
+              "RelativeDocumentMoniker": "GDB.Business.Entities\\Accounts\\Current.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Entities\\Accounts\\Current.cs",
+              "RelativeToolTip": "GDB.Business.Entities\\Accounts\\Current.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T17:13:01.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AccountRepositorySQL.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Repositories\\AccountRepositorySQL.cs",
+              "RelativeDocumentMoniker": "GDB.Repositories\\AccountRepositorySQL.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Repositories\\AccountRepositorySQL.cs",
+              "RelativeToolTip": "GDB.Repositories\\AccountRepositorySQL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T13:36:07.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AccountValidatorFactory.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Utilities\\Validators\\AccountValidatorFactory.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Validators\\AccountValidatorFactory.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Utilities\\Validators\\AccountValidatorFactory.cs",
+              "RelativeToolTip": "GDB.Utilities\\Validators\\AccountValidatorFactory.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T12:49:37.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SavingsValidator.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Utilities\\Validators\\SavingsValidator.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Validators\\SavingsValidator.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Utilities\\Validators\\SavingsValidator.cs",
+              "RelativeToolTip": "GDB.Utilities\\Validators\\SavingsValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:15:09.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TransferDTO.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Entities\\Transaction\\TransferDTO.cs",
+              "RelativeDocumentMoniker": "GDB.Business.Entities\\Transaction\\TransferDTO.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Entities\\Transaction\\TransferDTO.cs",
+              "RelativeToolTip": "GDB.Business.Entities\\Transaction\\TransferDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T07:39:51.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CurrentValidator.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Utilities\\Validators\\CurrentValidator.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Validators\\CurrentValidator.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Utilities\\Validators\\CurrentValidator.cs",
+              "RelativeToolTip": "GDB.Utilities\\Validators\\CurrentValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:13:56.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "GDB.UI.ConsoleApp.csproj",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.UI.ConsoleApp\\GDB.UI.ConsoleApp.csproj",
+              "RelativeDocumentMoniker": "GDB.UI.ConsoleApp\\GDB.UI.ConsoleApp.csproj",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.UI.ConsoleApp\\GDB.UI.ConsoleApp.csproj",
+              "RelativeToolTip": "GDB.UI.ConsoleApp\\GDB.UI.ConsoleApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-30T12:02:18.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UnableToTransferAmountException .cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Utilities\\Validators\\Exceptions\\UnableToTransferAmountException .cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Validators\\Exceptions\\UnableToTransferAmountException .cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Utilities\\Validators\\Exceptions\\UnableToTransferAmountException .cs",
+              "RelativeToolTip": "GDB.Utilities\\Validators\\Exceptions\\UnableToTransferAmountException .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T03:29:53.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PayeeIsInactiveException.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Utilities\\Validators\\Exceptions\\PayeeIsInactiveException.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Validators\\Exceptions\\PayeeIsInactiveException.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Utilities\\Validators\\Exceptions\\PayeeIsInactiveException.cs",
+              "RelativeToolTip": "GDB.Utilities\\Validators\\Exceptions\\PayeeIsInactiveException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T02:57:07.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "NPCIController.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.External.NPCI.API\\NPCIController.cs",
+              "RelativeDocumentMoniker": "GDB.External.NPCI.API\\NPCIController.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.External.NPCI.API\\NPCIController.cs",
+              "RelativeToolTip": "GDB.External.NPCI.API\\NPCIController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T13:43:32.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PayeeStatus.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Entities\\Payees\\PayeeStatus.cs",
+              "RelativeDocumentMoniker": "GDB.Business.Entities\\Payees\\PayeeStatus.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Entities\\Payees\\PayeeStatus.cs",
+              "RelativeToolTip": "GDB.Business.Entities\\Payees\\PayeeStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T07:46:58.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CompanyRegistrationController.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.External.CompanyRegistration.API\\CompanyRegistrationController.cs",
+              "RelativeDocumentMoniker": "GDB.External.CompanyRegistration.API\\CompanyRegistrationController.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.External.CompanyRegistration.API\\CompanyRegistrationController.cs",
+              "RelativeToolTip": "GDB.External.CompanyRegistration.API\\CompanyRegistrationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T13:44:36.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AccountNotificationController.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.External.Notification.API\\AccountNotificationController.cs",
+              "RelativeDocumentMoniker": "GDB.External.Notification.API\\AccountNotificationController.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.External.Notification.API\\AccountNotificationController.cs",
+              "RelativeToolTip": "GDB.External.Notification.API\\AccountNotificationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T13:59:48.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "LimitExceedingException.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Utilities\\Validators\\Exceptions\\LimitExceedingException.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Validators\\Exceptions\\LimitExceedingException.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Utilities\\Validators\\Exceptions\\LimitExceedingException.cs",
+              "RelativeToolTip": "GDB.Utilities\\Validators\\Exceptions\\LimitExceedingException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T11:23:20.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "WrongPinException.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Utilities\\Validators\\Exceptions\\WrongPinException.cs",
+              "RelativeDocumentMoniker": "GDB.Utilities\\Validators\\Exceptions\\WrongPinException.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Utilities\\Validators\\Exceptions\\WrongPinException.cs",
+              "RelativeToolTip": "GDB.Utilities\\Validators\\Exceptions\\WrongPinException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T11:23:28.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "PayeeSource.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Entities\\Payees\\PayeeSource.cs",
+              "RelativeDocumentMoniker": "GDB.Business.Entities\\Payees\\PayeeSource.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Entities\\Payees\\PayeeSource.cs",
+              "RelativeToolTip": "GDB.Business.Entities\\Payees\\PayeeSource.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T07:49:46.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Privilege.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Entities\\Accounts\\Privilege.cs",
+              "RelativeDocumentMoniker": "GDB.Business.Entities\\Accounts\\Privilege.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Entities\\Accounts\\Privilege.cs",
+              "RelativeToolTip": "GDB.Business.Entities\\Accounts\\Privilege.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T07:56:05.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "WithdrawDTO.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Entities\\Transaction\\WithdrawDTO.cs",
+              "RelativeDocumentMoniker": "GDB.Business.Entities\\Transaction\\WithdrawDTO.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Entities\\Transaction\\WithdrawDTO.cs",
+              "RelativeToolTip": "GDB.Business.Entities\\Transaction\\WithdrawDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T07:42:19.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "TransferMode.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Entities\\Transaction\\TransferMode.cs",
+              "RelativeDocumentMoniker": "GDB.Business.Entities\\Transaction\\TransferMode.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\GDB.Business.Entities\\Transaction\\TransferMode.cs",
+              "RelativeToolTip": "GDB.Business.Entities\\Transaction\\TransferMode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T07:41:45.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "GDBTest.AssemblyInfo.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\UnitTestGDB\\obj\\Debug\\net8.0\\GDBTest.AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "UnitTestGDB\\obj\\Debug\\net8.0\\GDBTest.AssemblyInfo.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\UnitTestGDB\\obj\\Debug\\net8.0\\GDBTest.AssemblyInfo.cs",
+              "RelativeToolTip": "UnitTestGDB\\obj\\Debug\\net8.0\\GDBTest.AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:36:53.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "SavingsAccountValidatorTest.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\UnitTestGDB\\SavingsAccountValidatorTest.cs",
+              "RelativeDocumentMoniker": "UnitTestGDB\\SavingsAccountValidatorTest.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\UnitTestGDB\\SavingsAccountValidatorTest.cs",
+              "RelativeToolTip": "UnitTestGDB\\SavingsAccountValidatorTest.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAAALEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:35:25.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CurrentAccountValidatorTest.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\UnitTestGDB\\CurrentAccountValidatorTest.cs",
+              "RelativeDocumentMoniker": "UnitTestGDB\\CurrentAccountValidatorTest.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\UnitTestGDB\\CurrentAccountValidatorTest.cs",
+              "RelativeToolTip": "UnitTestGDB\\CurrentAccountValidatorTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:35:20.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "SavingsAccountValidator.Test.AssemblyInfo.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\UnitTestGDB\\obj\\Debug\\net8.0\\SavingsAccountValidator.Test.AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "UnitTestGDB\\obj\\Debug\\net8.0\\SavingsAccountValidator.Test.AssemblyInfo.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\UnitTestGDB\\obj\\Debug\\net8.0\\SavingsAccountValidator.Test.AssemblyInfo.cs",
+              "RelativeToolTip": "UnitTestGDB\\obj\\Debug\\net8.0\\SavingsAccountValidator.Test.AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:17:23.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "AccountValidator.Test.AssemblyInfo.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\UnitTestGDB\\obj\\Debug\\net8.0\\AccountValidator.Test.AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "UnitTestGDB\\obj\\Debug\\net8.0\\AccountValidator.Test.AssemblyInfo.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Windows Shared Folder\\GDB\\UnitTestGDB\\obj\\Debug\\net8.0\\AccountValidator.Test.AssemblyInfo.cs",
+              "RelativeToolTip": "UnitTestGDB\\obj\\Debug\\net8.0\\AccountValidator.Test.AssemblyInfo.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:08:21.711Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
